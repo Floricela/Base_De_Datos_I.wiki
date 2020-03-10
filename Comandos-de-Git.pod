@@ -75,7 +75,7 @@ Clonamos el repositorio de github o bitbucket
 
 	git clone <url>
 
-Clonamos el repositorio de github o bitbucket ?????
+Clonamos el repositorio de github o bitbucket 
 
 	git clone <url> git-demo
 
