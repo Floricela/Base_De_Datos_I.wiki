@@ -14,9 +14,6 @@ git remote add origin https://github.com/Floricela/venta.git
 
 git push -u origin master
 
-=head2 Se usa para establecer un email:
-
-git config --global user.email sam@google.com
 
 =head2 El siguiente comando agrega un nombre de archivo temp.txt en el directorio local del index:
 
