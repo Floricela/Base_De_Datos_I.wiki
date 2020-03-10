@@ -4,7 +4,7 @@ git init README.md
 
 git commit -m "first commit"
 
-git remote add origin https://github.com/Floricela/venta.git
+git remote add origin https://github.com/Floricela/Base_de_Datos.git
 
 git push -u origin master
 
