@@ -1,4 +1,4 @@
-# Crea un nuevo repositorio en la línea de comando
+* # Crea un nuevo repositorio en la línea de comando
 
 git init README.md
 
@@ -28,8 +28,6 @@ comprometidos.
 git status
 
 Envía los cambios que se han hecho en la rama principal de los repertorios remotos que están asociados con el directorio que está trabajando. 
-* * * * * * * * ** *** 
-
 
 git push origin master
 
