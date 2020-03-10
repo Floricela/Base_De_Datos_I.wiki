@@ -26,9 +26,10 @@ git status
 
 
 =head2 Para resetear el index y el directorio que está trabajando al último estado comprometido se usa este comando:
+
     git reset - -hard HEAD
 
-Configuración Básica
+=head2 Configuración Básica
 
 Configurar Nombre que salen en los commits
 
