@@ -1,4 +1,4 @@
-=head1 * # Crea un nuevo repositorio en la línea de comando
+=head2  # Crea un nuevo repositorio en la línea de comando
 
 git init README.md
 
