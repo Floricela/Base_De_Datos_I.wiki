@@ -8,7 +8,7 @@ git remote add origin https://github.com/Floricela/Base_de_Datos.git
 
 git push -u origin master
 
-Empujar un repositorio existente desde la línea de comando
+=head2 Empujar un repositorio existente desde la línea de comando
 
 git remote add origin https://github.com/Floricela/venta.git
 
@@ -24,12 +24,9 @@ comprometidos.
 
 git status
 
-=head2 Envía los cambios que se han hecho en la rama principal de los repertorios remotos que están asociados con el directorio que está trabajando. 
 
-git push origin master
-
-=head2 Para resetear el index y el directorio que está trabajando al último estado comprometido se usa este comando:
-git reset - -hard HEAD
+ Para resetear el index y el directorio que está trabajando al último estado comprometido se usa este comando:
+    git reset - -hard HEAD
 Configuración Básica
 
 Configurar Nombre que salen en los commits
